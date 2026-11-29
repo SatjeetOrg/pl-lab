@@ -114,7 +114,7 @@ resource "aws_lambda_function" "worker" {
   filename         = data.archive_file.worker.output_path
   source_code_hash = data.archive_file.worker.output_base64sha256
   timeout          = var.lambda_timeout_seconds
-  memory_size      = 128
+  memory_size      = 256
 }
 
 resource "aws_lambda_event_source_mapping" "orders" {
