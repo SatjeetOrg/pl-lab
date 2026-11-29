@@ -15,7 +15,7 @@ variable "name_prefix" {
 variable "lambda_timeout_seconds" {
   description = "Worker function timeout."
   type        = number
-  default     = 30
+  default     = 90
 }
 
 variable "queue_visibility_timeout" {
