@@ -77,7 +77,6 @@ data "aws_iam_policy_document" "worker_queue" {
   statement {
     actions = [
       "sqs:ReceiveMessage",
-      "sqs:DeleteMessage",
       "sqs:GetQueueAttributes",
     ]
     resources = [aws_sqs_queue.orders.arn]
