@@ -36,9 +36,6 @@ resource "aws_sqs_queue_policy" "allow_sns" {
       Principal = { Service = "sns.amazonaws.com" }
       Action    = "sqs:SendMessage"
       Resource  = aws_sqs_queue.orders.arn
-      Condition = {
-        ArnEquals = { "aws:SourceArn" = aws_sns_topic.events.arn }
-      }
     }]
   })
 }
