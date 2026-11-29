@@ -1,3 +1,4 @@
+# The default VPC is looked up, not created. Security groups attach to it.
 data "aws_vpc" "default" {
   default = true
 }
