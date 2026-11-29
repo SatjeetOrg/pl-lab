@@ -27,5 +27,5 @@ variable "queue_visibility_timeout" {
 variable "max_receive_count" {
   description = "Receives before a message moves to the dead-letter queue."
   type        = number
-  default     = 3
+  default     = 1
 }
